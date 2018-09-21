@@ -4,24 +4,24 @@
 **Please refer to the User Manual (UM) and LMMD** [Software Configuration Management (SCM)](https://qatrack.epa.gov/media/sop_tab/1399/G-LMMD-SOP-1399-0_SCM_signed.pdf) **SOP for more information.**
 
 
-###**ORD QA TRACK**
+## **ORD QA TRACK**
 
 SCM and version control are maintained in two SCM tools for ORD. GitHub is the primary repository for EPA developed source code and is the recommended repository for managing all code. [ORD QA Track](https://qatrack.epa.gov/) is another for the database file storage.
 
 
-**# Software Version Deployment**
+## **Software Version Deployment**
 
 
-**# Preferred Method Version Deployment**
+## **Preferred Method Version Deployment**
 
 This section describes a step-by-step installation of the latest version update from GitHub to the user's computer.
 
 
-# **Prerequisites**
+##  **Prerequisites**
 1. **Python 3.6.5 or greater with pandas package** - [https://www.python.org/downloads/](https://www.python.org/downloads/) a. When installing, make sure that pip gets chosen as an additional feature.
 2.The latest version of **Pip**. Included with Python installation.
 
-# **Installation of python module**
+## **Installation of python module**
 
 While some of the Master List outputs can be found as .csv file in the output folder of the respective modules, use of Python permits further customization the output and the integration of the output into other Python programs.
 
