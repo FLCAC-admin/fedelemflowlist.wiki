@@ -1,4 +1,4 @@
-**## Copyright (c) 2018**
+## ** Copyright (c) 2018**
 
 The Federal Commons Master List is developed and maintained by National Risk Management Research Laboratory Office of Research and Development U.S. Environmental Protection Agency, Cincinnati, OH 45268 as a part of the Federal Commons Technical Working Group. 
 
@@ -7,7 +7,7 @@ The United States Environmental Protection Agency (EPA) GitHub project code is p
 [https://www.epa.gov/webguide/github-guidance#open](https://www.epa.gov/webguide/github-guidance#open)
 
 
-**## DISCLAIMER**
+## ** DISCLAIMER**
 
 **Disclaimer of Endorsement**
 
