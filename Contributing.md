@@ -6,7 +6,7 @@ Serves as the primary point of contact for all management issues related to this
 ##  Dr. Wesley Ingwersen, Principal Investigator (PI) and Technical Lead 
 
 [Life Cycle and Decision Support Branch (LCDSB)](https://intranet.ord.epa.gov/nrmrl/land-and-materials-management-division-lmmd)
-Responsible for overall project. e-mail: wesley.ingwersen@epa.gov_
+Responsible for overall project.
 
 ## Dr. Daniel Young, Software Configuration Management (SCM)
 
