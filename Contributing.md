@@ -3,7 +3,8 @@
 [Life Cycle and Decision Support Branch (LCDSB)](https://intranet.ord.epa.gov/nrmrl/land-and-materials-management-division-lmmd) 
 Serves as the primary point of contact for all management issues related to this project and software.
 
-##  Dr. Wesley Ingwersen, Principal Investigator (PI) and Technical Lead ##- wesley.ingwersen@epa.gov_
+##  Dr. Wesley Ingwersen, Principal Investigator (PI) and Technical Lead 
+wesley.ingwersen@epa.gov_
 [Life Cycle and Decision Support Branch (LCDSB)](https://intranet.ord.epa.gov/nrmrl/land-and-materials-management-division-lmmd)
 Responsible for overall project.
 
