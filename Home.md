@@ -9,11 +9,11 @@ The flow list is a list of resources and emissions that can be used in life cycl
  [Edelen A, Ingwersen W, Rodríguez C, Alvarenga R, Almeida ARd, Wernet G (2017) Critical Review of Elementary Flows in LCA data.
   International Journal of Life Cycle Assessment doi:10.1007/s11367-017-1354-3](https://www.ncbi.nlm.nih.gov/pubmed/29456293)
 
-To use the flow list as a static downloadable resource, see [Use the Flow List](Use-the-Flow-List.md).
+To use the flow list as a static downloadable resource, see [Use the Flow List](Use-the-Flow-List).
 
-To use the flow list in a dynamic way using code, see [Build & Run](Build-&-Run.md).
+To use the flow list in a dynamic way using code, see [Build & Run](Build-&-Run).
 
-To contribute to the flow list see [Contributing](contributing.md).
+To contribute to the flow list see [Contributing](Contributing).
 
 
 
