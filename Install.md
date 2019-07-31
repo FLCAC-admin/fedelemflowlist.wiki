@@ -1,9 +1,10 @@
 ###  **Prerequisites**
 
-1. **Python 3.6.5 or greater** - [https://www.python.org/downloads/](https://www.python.org/downloads/) a. When installing, make sure that pip gets chosen as an additional feature.
-2. The latest version of **pip**. Included as a defautl option with Python installation.
+1. **Python 3.6.5 or greater, 64-bit version** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
+The 64-bit version is required for use of the pyarrow dependency. 
+2. The latest version of **pip**. Included as a default option with Python installation.
 
-## **Installation of python module and dependencies for users**
+## **Installation of python module and dependencies**
 
 Install a release directly from github using pip. From a command line interface, run:
 > pip install git+https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List.git@v1.0#egg=Federal-LCA-Commons-Elementary-Flow-List
