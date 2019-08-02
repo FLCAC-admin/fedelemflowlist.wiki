@@ -1,3 +1,5 @@
+<i>generated from v1.0-rc</i> 
+
 ## fedelemflowlist module
 
 DESCRIPTION
