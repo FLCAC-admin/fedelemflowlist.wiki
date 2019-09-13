@@ -5,7 +5,7 @@ The flow list can be revised by adding to the input files used to build the flow
   We recommend these steps:
   
   1. Read the [EPA Report](https://cfpub.epa.gov/si/si_public_search_results.cfm?simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019)
-) describing how the flows and contexts are defined. 
+describing how the flows and contexts are defined. 
   2. Identify the class appropriate to add the flow to, and the appropriate nomenclature or term sources to use. For example, the 
   [EPA Substance Registry Services](https://ofmpub.epa.gov/sor_internet/registry/substreg/LandingPage.do) 'EPA Registry Name'
    is the first choice name for Chemicals.
