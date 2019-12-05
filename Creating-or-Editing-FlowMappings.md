@@ -29,11 +29,13 @@ We recommend these steps:
 5.  For all source flows, determine the TargetFlowName, TargetFlowContext, and TargetUnit from
     the FlowList, and add them to the mapping file.
 
-6.  Save these changes, and run the Python
-    script [test_flow_mapping](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/tests/test_flow_mappings.py) to
+6.  Run the [add_uuid_to_flowmapping](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/scripts/add_uuid_to_flowmappings.py)
+    script to automatically lookup and add the Target FlowUUID.
+
+7.  Run the [test_flow_mapping](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/tests/test_flow_mappings.py) to
     be sure your edits or new mapping file(s) are valid.
 
-7.  After verifying that the mapping files are valid with the new flow
+8.  After verifying that the mapping files are valid with the new flow
     mapping, create the pull request to be reviewed by one of the
     list [maintainers](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/wiki/People#maintainers).
     Please describe the reason for your change.
