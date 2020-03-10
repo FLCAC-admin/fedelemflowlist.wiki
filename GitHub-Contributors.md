@@ -282,4 +282,4 @@ fedelemflowlist.write_jsonld(flows_in_mappings,f'FedCommonsFlows_with_NEI_TRI_ma
 ```
 
 
-See the documentation of the main module and scripts in the [Doc_Strings](Doc-Strings)
+See the documentation of the main module and scripts in the [Doc Strings](GitHub-Contributors#doc-strings) section.
