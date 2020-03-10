@@ -38,7 +38,7 @@ in that environment.
 ## **Working with latest master version in PyCharm**
 
 ### Prerequisites
-These are in addition to those on [Install](Install).
+These are in addition to those detailed in [Install for Users](GitHub-Contributors#install-for-users) above.
 1. [PyCharm](https://www.jetbrains.com/pycharm/)
 2. [git](https://git-scm.com)
 
