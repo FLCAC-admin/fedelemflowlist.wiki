@@ -80,7 +80,6 @@ The flow list mappings can be revised by adding to or editing the
 mapping files used to associate the flow list with other datasets. Edits
 to these files will update the flow list once it is rebuilt. This
 process must be done through forking and a pull request.
-See [Contributing](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/wiki/Contributing).
 
 We recommend these steps:
 
