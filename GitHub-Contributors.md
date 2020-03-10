@@ -52,7 +52,6 @@ to get the URL to use for git
 
 The flow list can be revised by adding to the input files used to build the flow list.
  Edits to these files will update the flow list once it is rebuilt. This process has to be done through forking and a pull request.
-  See [Contributing](Contributing).
   
   We recommend these steps:
   
