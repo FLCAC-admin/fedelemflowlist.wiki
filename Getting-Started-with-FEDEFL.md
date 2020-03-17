@@ -61,8 +61,7 @@ CSV_FILE = "C:/Users/ms/Desktop/flows.csv"
 
 with open(CSV_FILE, "wb") as f:
   writer = csv.writer(f)
-  writer.writerow(["UUID", "Name", "Category", "CAS", "Formula", 
-                   "Ref.Unit", "Ref.Quantity"])
+  writer.writerow(["FlowName", "FlowUUID", "FlowContext", "SourceUnit", "CAS", "Formula"])
   dao = FlowDao(db)
   for flow in dao.getAll():
     if flow.flowType != FlowType.ELEMENTARY_FLOW:
@@ -70,8 +69,13 @@ with open(CSV_FILE, "wb") as f:
     cat = CategoryPath.getFull(flow.category)
     refq = flow.referenceFlowProperty
     refu = refq.unitGroup.referenceUnit
-    writer.writerow([flow.refId, flow.name, cat, flow.casNumber,
-                     flow.formula, refu.name, refq.name])
+    try:
+      writer.writerow([flow.name, flow.refId, cat, refu.name, flow.casNumber, flow.formula])
+    except:
+      try:
+        writer.writerow([flow.name, flow.refId, cat, refu.name])
+      except:
+        writer.writerow(["[Error]", flow.refId, cat, refu.name])
 ```
 You can specify the file path where you would like to save the output from openLCA.  
 
