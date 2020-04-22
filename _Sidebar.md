@@ -1,19 +1,35 @@
 [Wiki Home](Home)  
 [Getting Started](Getting-Started-with-FEDEFL)
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Download for Use](Getting-Started-with-FEDEFL#download-for-use)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping a Dataset](Getting-Started-with-FEDEFL#mapping-a-dataset)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Resources](Getting-Started-with-FEDEFL#resources-for-mapping)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Source Data](Getting-Started-with-FEDEFL#preparing-source-data)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping Flowables](Getting-Started-with-FEDEFL#mapping-flowables)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping Contexts](Getting-Started-with-FEDEFL#mapping-contexts)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Generate a JSON](Getting-Started-with-FEDEFL#generating-a-json-ld-file)
+
 [GitHub Contributers](GitHub-Contributors)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install for Users](GitHub-Contributors#install-for-users)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install for Maintainers](GitHub-Contributors#install-for-maintainers)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Flow List Additions](GitHub-Contributors#flow-list-additions)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Flow Mappings](GitHub-Contributors#create-or-edit-flow-mappings)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Rebuild the List](GitHub-Contributors#rebuild-the-list)
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Doc Strings](GitHub-Contributors#doc-strings)  
+
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Code Examples](GitHub-Contributors#fedelemflowlist-code-examples)
+
 [Maintaining FEDEFL](Maintaining-FEDEFL)  
+
 [People](People)
