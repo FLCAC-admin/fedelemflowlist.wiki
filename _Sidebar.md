@@ -9,7 +9,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Generate a JSON](Getting-Started-with-FEDEFL#generating-a-json-ld-file)  
 [FEDEFL in openLCA](FEDEFL-in-openLCA)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Creating a Database](FEDEFL-in-openLCA#creating-a-fedefl-database-in-openlca)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping in openLCA](FEDEFL-in-openLCA#mapping-a-dataset-within-openlca) 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping in openLCA](FEDEFL-in-openLCA#mapping-a-dataset-within-openlca)  
 [GitHub Contributers](GitHub-Contributors)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install for Users](GitHub-Contributors#install-for-users)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Install for Maintainers](GitHub-Contributors#install-for-maintainers)  
