@@ -25,10 +25,6 @@ These instructions describe starting a new openLCA database with the FEDEFL as t
 4. Once the FEDEFL is downloaded to your computer, navigate to your openLCA database, right-click on your open database and select **Import**
 
 <table><tr><td>
-    <img src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image4.png?raw=true" />
-</td></tr></table>
-
-<table><tr><td>
     <img src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image4a.png?raw=true" />
 </td></tr></table>
 
