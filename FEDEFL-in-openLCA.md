@@ -43,3 +43,7 @@ Select **Next** and navigate to your JSON-LD file location in Windows Explorerdo
 </td></tr></table>
 
 # Mapping a Dataset within openLCA
+
+*Instructions created for openLCA version 1.10.2*
+
+The Flow Mapping feature in openLCA allows users to map existing databases to standardized elementary flow lists. These instructions describe mapping to the Federal LCA Commons Elementary Flow List (FEDEFL) within openLCA. More detail on the FEDEFL background and structure can be found here. These instructions explain mapping the openLCA reference flow list to the FEDEFL as an example. The stepwise approach to complete this mapping is as follows: 
