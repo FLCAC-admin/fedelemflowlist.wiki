@@ -3,9 +3,14 @@
 These instructions describe starting a new openLCA database with the FEDEFL as the reference flow list.
 
 1. Create a new openLCA database with just units and flow properties by right-clicking on the navigation pane and selecting **New database**.
+<p align="center">
+  <img width="460" height="300" src="http://www.fillmurray.com/460/300">
+</p>
 
 <table><tr><td>
-    <img src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image1.png?raw=true" />
+<p align="center">    
+    <img width = "400" height = "300 src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image1.png?raw=true/400/300" />
+</p>
 </td></tr></table>
 
 2. You will need to import the master version of the FEDEFL into your database. To do this you can download a JSON-LD file from the Federal LCA Commons website (lcacommons.gov). Select **elementary_flow_list repository** under the Federal_LCA_Commons Group/Repository.
