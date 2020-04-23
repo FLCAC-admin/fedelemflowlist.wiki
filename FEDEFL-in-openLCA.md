@@ -28,6 +28,9 @@ These instructions describe starting a new openLCA database with the FEDEFL as t
     <img src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image4.png?raw=true" />
 </td></tr></table>
 
+<table><tr><td>
+    <img src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image4a.png?raw=true" />
+</td></tr></table>
 5. Select **Other**, **Linked Data (JSON-LD)**. 
 
 <table><tr><td>
