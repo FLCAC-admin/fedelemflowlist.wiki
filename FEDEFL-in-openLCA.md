@@ -6,7 +6,7 @@ These instructions describe starting a new openLCA database with the FEDEFL as t
 
 <table><tr><td>
 <p align="center">    
-    <img width = "650" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image1.png?raw=true/650/400" />
+    <img width = "850" height = "600" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image1.png?raw=true/850/600" />
 </p>
 </td></tr></table>
 
