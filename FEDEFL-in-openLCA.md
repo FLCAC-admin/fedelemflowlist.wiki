@@ -11,25 +11,33 @@ These instructions describe starting a new openLCA database with the FEDEFL as t
 2. You will need to import the master version of the FEDEFL into your database. To do this you can download a JSON-LD file from the Federal LCA Commons website (lcacommons.gov). Select **elementary_flow_list repository** under the Federal_LCA_Commons Group/Repository.
 
 <table><tr><td>
-    <img src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image3.png?raw=true" />
+    <img src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image2.png?raw=true" />
 </td></tr></table>
 
 3. Select **Download Respoitory as JSON-LD**
 
-![Generate Upload Button](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image3.png?raw=true)
+<table><tr><td>
+    <img src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image3.png?raw=true" />
+</td></tr></table>
 
 4. Once the FEDEFL is downloaded to your computer, navigate to your openLCA database, right-click on your open database and select **Import**
 
-![Generate Upload Button](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image4.png?raw=true)
+<table><tr><td>
+    <img src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image4.png?raw=true" />
+</td></tr></table>
 
 5. Select **Other**, **Linked Data (JSON-LD)**. 
 
-![Generate Upload Button](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image5.png?raw=true)
+<table><tr><td>
+    <img src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image5.png?raw=true" />
+</td></tr></table>
 
 Select **Next** and navigate to your JSON-LD file location in Windows Explorerdownloaded from the Federal LCA Commons website and click **Select Folder**. Files in the chosen location will appear in the openLCA import window. Select the master FEDEFL file and click **Finish** to begin the import process. It will take several minutes for the FEDEFL to import into your database.
 
 6. Confirm that your flows have imported. An example of the FEDEFL flow folder structure in openLCA is shown below.
 
-![Generate Upload Button](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image6.png?raw=true)
+<table><tr><td>
+    <img src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image6.png?raw=true" />
+</td></tr></table>
 
 # Mapping a Dataset within openLCA
