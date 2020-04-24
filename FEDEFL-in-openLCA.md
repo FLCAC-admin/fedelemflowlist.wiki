@@ -72,7 +72,7 @@ If a flow already exists in the database, you will also see a message indicating
 
 9. You can replace flows in processes, LCIA methods, and flows all in one step by checking the appropriate boxes. Select **Delete replaced and unused flows** to remove the new obsolete flows. 
 
-** *Note** that at least one process and/or LCIA method needs to be preloaded to this database for flows to be replaced. The mapping feature does not work if there are no processes or LCIA methods in the database.*
+***Note** that at least one process and/or LCIA method needs to be preloaded to this database for flows to be replaced. The mapping feature does not work if there are no processes or LCIA methods in the database.*
 
 10. It may take several minutes to replace the flows, depending on the size of the database.
 
