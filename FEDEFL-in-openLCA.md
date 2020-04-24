@@ -82,7 +82,7 @@ If a flow already exists in the database, you will also see a message indicating
 
 Users should confirm that the mappings look correct in their processes and/or LCIA methods (*see below for modifications to example process from step 2*).
 
-** *Note** The flow mapping will note delete any flow folders. Users can manually delete empty flow folders after mapping.*
+***Note** The flow mapping will note delete any flow folders. Users can manually delete empty flow folders after mapping.*
 
 
 
