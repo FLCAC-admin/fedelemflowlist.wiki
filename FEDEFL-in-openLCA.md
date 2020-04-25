@@ -62,15 +62,45 @@ The Flow Mapping feature in openLCA allows users to map existing databases to st
 
 Select **Tools**, **Open file**. Navigate to the JSON-LD file location within Windows Explorer and select open in Windows Explorer.
 
+<table><tr><td>
+<p align="center">    
+    <img width = "950" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Mapping_image2.png?raw=true/950/400" />
+</p>
+</td></tr></table>
+
 4. Select **Open mapping definition**. **Open mapping definition** should indicate the mapping you have selected. Select **Okay**.
+
+<table><tr><td>
+<p align="center">    
+    <img width = "950" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Mapping_image3.png?raw=true/950/400" />
+</p>
+</td></tr></table>
 
 5. The source system should be your existing openLCA database. You can select the source system by clicking the database icon. The target system should be your JSON-LD mapping file. You can select the target system by clicking on the paper icon.
 
+<table><tr><td>
+<p align="center">    
+    <img width = "950" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Mapping_image4.png?raw=true/950/400" />
+</p>
+</td></tr></table>
+
 6. Run a check on the mapping by selecting the **Check Mappings** button.
+
+<table><tr><td>
+<p align="center">    
+    <img width = "950" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Mapping_image5.png?raw=true/950/400" />
+</p>
+</td></tr></table>
 
 7. When the checking is complete, the mapping status will appear in the first column. A green checkmark will indicate if the flow is in sync with the database and there is a successful mapping. Error messages will show if there is an issue with the mapping. 
 
 For example, error messages will show for missing target UUIDs if the mapping file did not contain the correct FEDEFL flows.
+
+<table><tr><td>
+<p align="center">    
+    <img width = "950" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Mapping_image6.png?raw=true/950/400" />
+</p>
+</td></tr></table>
 
 If a flow already exists in the database, you will also see a message indicating a flow mapping is not necessary.
 
@@ -80,17 +110,47 @@ If a flow already exists in the database, you will also see a message indicating
 
 8. To apply the mapping select **Flow mapping**, **Apply on database**.
 
+<table><tr><td>
+<p align="center">    
+    <img width = "950" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Mapping_image7.png?raw=true/950/400" />
+</p>
+</td></tr></table>
+
 9. You can replace flows in processes, LCIA methods, and flows all in one step by checking the appropriate boxes. Select **Delete replaced and unused flows** to remove the new obsolete flows. 
+
+<table><tr><td>
+<p align="center">    
+    <img width = "950" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Mapping_image8.png?raw=true/950/400" />
+</p>
+</td></tr></table>
 
 ***Note** that at least one process and/or LCIA method needs to be preloaded to this database for flows to be replaced. The mapping feature does not work if there are no processes or LCIA methods in the database.*
 
 10. It may take several minutes to replace the flows, depending on the size of the database.
 
+<table><tr><td>
+<p align="center">    
+    <img width = "950" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Mapping_image9.png?raw=true/950/400" />
+</p>
+</td></tr></table>
+
 11. Once the mapping is complete, the flow mapping status will update. If you selected to **Delete replaced and unused flows** then a successful mapping will show that the target mapping was applied to the source flow and removed.
+
+<table><tr><td>
+<p align="center">    
+    <img width = "950" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Mapping_image10.png?raw=true/950/400" />
+</p>
+</td></tr></table>
 
 12. Users need to close and reopen a database to make sure that the flow mapping is applied.
 
 Users should confirm that the mappings look correct in their processes and/or LCIA methods (*see below for modifications to example process from step 2*).
+
+<table><tr><td>
+<p align="center">    
+    <img width = "950" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Mapping_image11.png?raw=true/950/400" />
+</p>
+</td></tr></table>
 
 ***Note** The flow mapping will note delete any flow folders. Users can manually delete empty flow folders after mapping.*
 
