@@ -68,6 +68,10 @@ For example, error messages will show for missing target UUIDs if the mapping fi
 
 If a flow already exists in the database, you will also see a message indicating a flow mapping is not necessary.
 
+
+***Note** Close-out any processes or methods you wish to apply the mapping to before continuing with step 8.*
+
+
 8. To apply the mapping select **Flow mapping**, **Apply on database**.
 
 9. You can replace flows in processes, LCIA methods, and flows all in one step by checking the appropriate boxes. Select **Delete replaced and unused flows** to remove the new obsolete flows. 
