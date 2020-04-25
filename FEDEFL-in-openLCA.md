@@ -52,6 +52,12 @@ The Flow Mapping feature in openLCA allows users to map existing databases to st
 
 2. Before starting the mapping process, you can select a sample process to view elementary flows specified before the mapping. Remember this process and come back to check it after the mapping process is complete.
 
+<table><tr><td>
+<p align="center">    
+    <img width = "950" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Mapping_image1.png?raw=true/950/400" />
+</p>
+</td></tr></table>
+
 3. Have your JSON-LD file with the mapped flows ready. Instructions for creating these JSON-LD files are available on the project GitHub site Wiki under Mapping a Dataset. A JSON-LD with the mappings ready for openLCA to the FEDEFL is available here. 
 
 Select **Tools**, **Open file**. Navigate to the JSON-LD file location within Windows Explorer and select open in Windows Explorer.
