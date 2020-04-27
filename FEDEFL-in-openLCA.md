@@ -50,7 +50,7 @@ The Flow Mapping feature in openLCA allows users to map existing databases to st
 
 1. Start with your openLCA database with complete openLCA reference data. It is recommended that users save a copy of their database before the mapping for reference.
 
-2. Before starting the mapping process, you can select a sample process to view elementary flows specified before the mapping. Remember this process and come back to check it after the mapping process is complete.
+2. Before starting the mapping process, you can select a sample process to view elementary flows specified before the mapping. Remember this process and come back to check it after the mapping process is is complete to ensure the mapping was completed correctly.  
 
 <table><tr><td>
 <p align="center">    
