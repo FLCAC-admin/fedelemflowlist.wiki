@@ -61,7 +61,7 @@ The Flow Mapping feature in openLCA allows users to map existing databases to st
 
 3. Have your JSON-LD file with the mapped flows ready. Instructions for creating these JSON-LD files are available on the project github site Wiki under [Mapping a Dataset](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/wiki/Getting-Started-with-FEDEFL#mapping-a-dataset). A JSON-LD with the mappings ready for openLCA to the FEDEFL is available on the [Federal Commons](https://www.lcacommons.gov). See [Creating a Database](FEDEFL-in-openLCA#creating-a-fedefl-database-in-openlca) for instructions on downloading a JSON-LD of the FEDEFL.
 
-Select **Tools**  **Flow Mapping (Experimental)**, **Open file**. Navigate to the JSON-LD file location within Windows Explorer and select **Open** in Windows Explorer.
+Select **Tools**, **Flow Mapping (Experimental)**, **Open file**. Navigate to the JSON-LD file location within Windows Explorer and select **Open** in Windows Explorer.
 
 <table><tr><td>
 <p align="center">    
@@ -127,7 +127,7 @@ If a flow already exists in the database, you will also see a message indicating
 
 ***Note** that at least one process and/or LCIA method needs to be preloaded to this database for flows to be replaced. The mapping feature does not work if there are no processes or LCIA methods in the database.*
 
-10. It may take several minutes to replace the flows, depending on the size of the database.
+***Note** it may take several minutes to replace the flows, depending on the size of the database.*
 
 <table><tr><td>
 <p align="center">    
@@ -135,7 +135,7 @@ If a flow already exists in the database, you will also see a message indicating
 </p>
 </td></tr></table>
 
-11. Once the mapping is complete, the flow mapping status will update. If you selected to **Delete replaced and unused flows** then a successful mapping will show that the target mapping was applied to the source flow and removed.
+10. Once the mapping is complete, the Flow mapping status will update. If you selected **Delete replaced and unused flows** then a successful mapping will show that the target mapping was applied to the source flow and removed.
 
 <table><tr><td>
 <p align="center">    
@@ -143,9 +143,7 @@ If a flow already exists in the database, you will also see a message indicating
 </p>
 </td></tr></table>
 
-12. Users need to close and reopen a database to make sure that the flow mapping is applied.
-
-Users should confirm that the mappings look correct in their processes and/or LCIA methods (*see below for modifications to example process from step 2*).
+11. Users need to close and reopen a database to make sure that the flow mapping has been applied. Users should confirm that the mappings look correct in their processes and/or LCIA methods (*see below for modifications to example process from step 2*).
 
 <table><tr><td>
 <p align="center">    
