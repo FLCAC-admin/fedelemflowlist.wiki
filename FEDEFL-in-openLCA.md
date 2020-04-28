@@ -85,7 +85,7 @@ Select **Tools**, **Flow Mapping (Experimental)**, **Open file**. Navigate to th
 </p>
 </td></tr></table>
 
-6. Run a check on the mapping by selecting the **Check Mappings** button.
+6. Click on the **Check Mappings** button to run a check on the mapping.
 
 <table><tr><td>
 <p align="center">    
