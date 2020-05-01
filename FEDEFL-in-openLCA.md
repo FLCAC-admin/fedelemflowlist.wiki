@@ -10,7 +10,7 @@ These instructions describe starting a new openLCA database with the FEDEFL as t
 </p>
 </td></tr></table>
 
-2. You will need to import the master version of the FEDEFL into your database. To do this you can download a JSON-LD file from the [Federal LCA Commons](lcacommons.gov). Select **elementary_flow_list** repository under the Federal_LCA_Commons Group/Repository.
+2. You will need to import the master version of the FEDEFL into your database. To do this you can download a JSON-LD file from the [Federal LCA Commons] (lcacommons.gov). Select **elementary_flow_list** repository under the Federal_LCA_Commons Group/Repository.
 
 <table><tr><td>
     <img src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Database_image2.png?raw=true" />
@@ -68,8 +68,6 @@ Select **Tools**, **Flow Mapping (Experimental)**, **Open file**. Navigate to th
     <img width = "950" height = "400" src="https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/Mapping_image2.png?raw=true/950/400" />
 </p>
 </td></tr></table>
-
-***Note** A JSON-LD with the mappings ready for openLCA to the FEDEFL can also be downloaded from the [Federal Commons](https://www.lcacommons.gov). See [Creating a Database](FEDEFL-in-openLCA#creating-a-fedefl-database-in-openlca) for instructions on downloading a JSON-LD of the FEDEFL.*
 
 4. Select **Open mapping definition**. **Open mapping definition** should indicate the mapping file you have selected. Select **Okay**.
 
