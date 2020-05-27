@@ -1,4 +1,4 @@
-## Creators
+# Creators
 
 [Wesley Ingwersen](https://github.com/WesIngwersen), US EPA <br>
 [Ashley Edelen](https://github.com/ashleyedelen), ERG <br>
@@ -10,4 +10,3 @@ Sarah Cashman, ERG <br>
 ## Maintainers
 
 [Wesley Ingwersen](https://github.com/WesIngwersen), US EPA <br>
-

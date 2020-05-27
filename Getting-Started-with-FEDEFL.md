@@ -1,23 +1,24 @@
-On this 'Getting Started' page you will find guidance for accessing the FEDEFL, creating project mappings to convert your existing LCA project inventories to match the FEDEFL, and using our online interface to convert your new mapping files to a JSON-LD file for importing into openLCA. 
+# Getting Started
 
-# Download for Use
+On this 'Getting Started' page you will find guidance for accessing the FEDEFL, creating project mappings to convert your existing LCA project inventories to match the FEDEFL, and using our online interface to convert your new mapping files to a JSON-LD file for importing into openLCA.
+
+## Download for Use
 
 The current FEDEFL release is available on the Federal LCA Commons here:  
-* [FEDEFL on the Federal LCA Commons](https://www.lcacommons.gov/lca-collaboration/Federal_LCA_Commons/elementary_flow_list/datasets)
 
+* [FEDEFL on the Federal LCA Commons](https://www.lcacommons.gov/lca-collaboration/Federal_LCA_Commons/elementary_flow_list/datasets)
 
 Simply click “Download” and select the format you prefer. JSON-LD is recommended for use with openLCA. Create a new database in openLCA, selecting ‘Units and flow properties’ under the ‘Database content’ category, then import your JSON_LD file to get started.
 
-
 The TRACI LCIA method is also available on the Commons mapped and ready to use with the FEDEFL. It can be found here:  
+
 * [TRACI on the Federal LCA Commons](https://www.lcacommons.gov/lca-collaboration/US_Environmental_Protection_Agency/TRACI/datasets)
 
-
 To learn more about the Federal LCA Commons click here:  
+
 * [About the Federal LCA Commons](https://www.lcacommons.gov/about-us-0)
 
-
-# Mapping a Dataset
+## Mapping a Dataset
 
 This section provides guidance to users interested in generating a mapping of their own dataset or existing openLCA projects to the FEDEFL. This will enable integration with the current repositories on the Federal LCA Commons that were generated using the FEDEFL.
 
@@ -27,27 +28,23 @@ This section provides guidance to users interested in generating a mapping of th
 
 * [Click here for the Mapping Template](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/resources/mapping_template.csv)
 
-
 **Complete list of FEDEFL flows**: This file provides all of the flowables and associated contexts in the FEDEFL and corresponds to the [flow list format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowList.md). This list includes CAS numbers and some synonyms for the flowables which can be helpful when mapping. This file also indicates which flowables are 'preferred' as well as which alternate units and conversion factors are available for each flowable. For more details about the flow list, please see the [EPA report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019).  
 
 * [Click here for the list of FEDEFL flows](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/resources/FedElemFlowList_1.0.2_all.xlsx)
-
 
 **All current mappings**: This file provides all of the existing mappings housed within this repository and corresponds to the [flow mapping format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). This list includes the 'SourceFlowName' and 'SourceFlowContext' entries for various datasets and the corresponding 'TargetFlowName' and 'TargetFlowContext' which can be helpful when mapping. This file also indicates the 'SourceUnit', 'TargetUnit', and any 'ConversionFactor' that may have been used.  
 
 * [Click here for All Current Mappings](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/resources/All_Mappings.xlsx)
 
-
 **All contexts**: This file provides all of the available environmental contexts for FEDEFL and corresponds to the [flow mapping format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). This list includes only the 'TargetFlowContext' names. This file is helpful when determining which contexts to assign for your flows.  
 
 * [Click here for All Contexts](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/resources/FEDEFLcontexts.xlsx)
 
-
 ## Preparing Source Data
 
 To start you will need a list of the elementary flows you wish to map. This may be newly collected data or an existing inventory you wish to convert to be FEDEFL compatible. Flows include the flowable names and their associated environmental context. The [EPA report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019) provides detailed definitions for elementary flows and the various flow components which are needed to model them appropriately.  
-    
-If you already have an openLCA database that you would like to map, you can export the flows using the following python script in openLCA: 
+
+If you already have an openLCA database that you would like to map, you can export the flows using the following python script in openLCA:
 
 ```
 import csv
@@ -77,6 +74,7 @@ with open(CSV_FILE, "wb") as f:
       except:
         writer.writerow(["[Error]", flow.refId, cat, refu.name])
 ```
+
 You can specify the file path where you would like to save the output from openLCA.  
 
 Once you have the data for which you want to create a mapping, follow these steps:
@@ -86,11 +84,10 @@ Once you have the data for which you want to create a mapping, follow these step
 3. Paste in your 'Source' data using the appropriate [fields](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). Your list being mapped is the ‘Source’, while the FEDEFL names are always the ‘Target’.
 4. The flowables must conform to the definition provided in the [EPA Report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019), which also provides details the criteria for preferred flowables.
 
-
 ## Mapping Flowables
 
 1. Download the [FedElemFlowList_1.x.x.x_all.xlsx](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/resources/FedElemFlowList_1.0.2_all.xlsx) and [All_Mappings.xlsx](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/resources/All_Mappings.xlsx), which are described above in [Resources for Mapping](Getting-Started-with-FEDEFL#resources-for-mapping).
-2. You must then go through the process of identifying the appropriate FEDEFL 'TargetFlowName' entries which match the 'SourceFlowName' entries you added to your template in the pre-formatting steps. The FEDEFL and All_Mappings CSVs will ensure you are using mappings that have been developed and verified by FEDEFL maintainers. 
+2. You must then go through the process of identifying the appropriate FEDEFL 'TargetFlowName' entries which match the 'SourceFlowName' entries you added to your template in the pre-formatting steps. The FEDEFL and All_Mappings CSVs will ensure you are using mappings that have been developed and verified by FEDEFL maintainers.
 
 If using excel, we recommend using an Index/Match formula across the files to generate the appropriate mappings in your 'TargetFlowName' based on your 'SourceFlowName' column.
 
@@ -100,20 +97,19 @@ Example formula in cell H2 for 'TargetFlowName' in the template:
 
 `=INDEX('All_Mappings.xlsx'!$H:$H,MATCH(B2,'All_Mappings.xlsx'!$B:$B,0))`  
 
-This formula can be applied to the whole list to generate as many mappings as possible, simplifying the process. If you have CAS numbers in your source data you can put them in an additional column in the mapping template and do a match to the FEDEFL file using the CAS numbers. 
+This formula can be applied to the whole list to generate as many mappings as possible, simplifying the process. If you have CAS numbers in your source data you can put them in an additional column in the mapping template and do a match to the FEDEFL file using the CAS numbers.
 
 * [Click here for more info about using an index/match formula.](https://exceljet.net/index-and-match)  
 
 3. In some cases you may not find a match using existing mappings. In these cases we recommend checking the following references to identify the CAS or any synonyms that may be associated with your 'SourceFlowName':
 
-*  [EPA - Substance Registry Services](https://ofmpub.epa.gov/sor_internet/registry/substreg/LandingPage.do)
-*  [EPA - Chemistry Dashboard](https://comptox.epa.gov/dashboard)
-*  [NIH - PubChem](https://pubchem.ncbi.nlm.nih.gov/)
+* [EPA - Substance Registry Services](https://ofmpub.epa.gov/sor_internet/registry/substreg/LandingPage.do)
+* [EPA - Chemistry Dashboard](https://comptox.epa.gov/dashboard)
+* [NIH - PubChem](https://pubchem.ncbi.nlm.nih.gov/)
 
-If you were able to identify a synonym or CAS you can check the FEDEFL CSV again to identify the appropriate 'TargetFlowName'. 
+If you were able to identify a synonym or CAS you can check the FEDEFL CSV again to identify the appropriate 'TargetFlowName'.
 
 The 'MatchCondition' field does not impact the automated JSON generation, but can be helpful to record relationships between the 'SourceFlowName' and 'TargetFlowName'. The [Flow Mapping format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md) guidance provides standard signs used for this field.
-
 
 ## Mapping Contexts
 
@@ -128,7 +124,6 @@ You will want to check contexts carefully if the 'SourceFlowContext' is unspecif
 `Gas, natural, in ground` which would map to the 'TargetFlowContext' `resource/air/subterranean`  
 or  
 `Water, river` which would map to the 'TargetFlowContext' `resource/water/fresh water body/river`  
-
 
 ## Mapping Target Units
 
@@ -155,7 +150,6 @@ The remaining fields are not required for your mapping file:
 * 'LastUpdated': Can be used to record the date that the mapping was generated
 
 'TargetFlowUUID' **should not be filled out**, this will be generated during the creation of your JSON file.
-
 
 ## Generating a JSON-LD File
 

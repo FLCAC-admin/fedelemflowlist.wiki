@@ -1,4 +1,5 @@
-[Wiki Home](Home)  
+# [Wiki Home](Home)
+
 [Getting Started](Getting-Started-with-FEDEFL)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Download for Use](Getting-Started-with-FEDEFL#download-for-use)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Mapping a Dataset](Getting-Started-with-FEDEFL#mapping-a-dataset)  
