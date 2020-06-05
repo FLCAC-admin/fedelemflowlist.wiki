@@ -44,7 +44,7 @@ This section provides guidance to users interested in generating a mapping of th
 
 To start you will need a list of the elementary flows you wish to map. This may be newly collected data or an existing inventory you wish to convert to be FEDEFL compatible. Flows include the flowable names and their associated environmental context. The [EPA report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019) provides detailed definitions for elementary flows and the various flow components which are needed to model them appropriately.  
 
-If you already have an openLCA database that you would like to map, you can export the flows using the following python script in openLCA:
+If you already have an openLCA database that you would like to map, you can export the flows using the following python script in openLCA. Make sure to update the csv file name and path as appropriate.
 
 ```
 import csv
