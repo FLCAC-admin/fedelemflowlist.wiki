@@ -16,8 +16,8 @@ flow mappings](GitHub-Contributors#create-or-edit-flow-mappings) files.  Other f
 ### **Prerequisites**
 
 1. **Python 3.6.5 or greater, 64-bit version** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
-The 64-bit version is required for use of the pyarrow dependency.
 2. The latest version of **pip**. Included as a default option with Python installation.
+3. A parquet engine such as pyarrow or fastparquet. **pyarrow** is required for users of 64-bit python while fastparquet can be used by those using 32-bit (but may require additional dependencies).
 
 ## **Installation of python module and dependencies**
 
