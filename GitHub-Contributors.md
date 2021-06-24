@@ -22,7 +22,7 @@ flow mappings](GitHub-Contributors#create-or-edit-flow-mappings) files.  Other f
 ## **Installation of python module and dependencies**
 
 Install a release directly from github using pip. From a command line interface, run:
-> pip install git+<https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List.git@v1.0#egg=Federal-LCA-Commons-Elementary-Flow-List>
+> pip install git+<https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List.git@v1.0#egg=fedelemflowlist>
 
 where you can replace 'v1.0' with the version you wish to use under [Releases](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/releases).
 
