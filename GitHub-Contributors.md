@@ -11,26 +11,6 @@ We further recommend working within a text or code editor (not Excel) to make ch
 The two primary manners of contributing are by [adding to the flow list](GitHub-Contributors#flow-list-additions) and [creating of editing
 flow mappings](GitHub-Contributors#create-or-edit-flow-mappings) files.  Other forms of contribution are also welcome, such as improvements to the list building code, JSON-LD output writing, adding analysis functions or tests, etc.
 
-## Install for Users
-
-### **Prerequisites**
-
-1. **Python 3.6.5 or greater, 64-bit version** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
-2. The latest version of **pip**. Included as a default option with Python installation.
-3. A parquet engine such as pyarrow or fastparquet. **pyarrow** is required for users of 64-bit python while fastparquet can be used by those using 32-bit (but may require additional dependencies).
-
-## **Installation of python module and dependencies**
-
-Install a release directly from github using pip. From a command line interface, run:
-> pip install git+<https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List.git@v1.0#egg=fedelemflowlist>
-
-where you can replace 'v1.0' with the version you wish to use under [Releases](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/releases).
-
-This should install all the necessary dependencies for you.
-
-To uninstall, use the command:
->pip uninstall fedelemflowlist
-
 ## Install for Maintainers
 
 `fedelemflowlist` has been developed in PyCharm on Windows, and instructions are provided for working with it
@@ -40,7 +20,7 @@ in that environment.
 
 ### Prerequisites
 
-These are in addition to those detailed in [Install for Users](GitHub-Contributors#install-for-users) above.
+These are in addition to those detailed in [Install for Users](Install) above.
 
 1. [PyCharm](https://www.jetbrains.com/pycharm/)
 2. [git](https://git-scm.com)
