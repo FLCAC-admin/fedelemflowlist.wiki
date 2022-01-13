@@ -5,3 +5,5 @@ The FEDEFL is developed using a Python package. The code generates a standardize
 The version of the package (see [Releases](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/releases/)) corresponds to the version of the flow list that it provides. The complete or 'master' list contains all valid flows, where the 'preferred' flows are the recommended flows for use in LCA data. The FEDEFL script can export a complete flowlist or subset lists and mapping files as ZIP archives of JSON-LD files conforming to openLCA software format requirements.
 
 The background and methodology behind creation of the flow list, as well as a summary of the flow list itself can be found in the USEPA Report ['The Federal LCA Commons Elementary Flow List: Background, Approach, Description and Recommendations for Use'](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019)
+
+For details on installing the `fedelemflowlist` package see [Install for users](Install)
