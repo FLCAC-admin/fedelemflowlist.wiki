@@ -30,11 +30,11 @@ This section provides guidance to users interested in generating a mapping of th
 
 **Complete list of FEDEFL flows**: This file provides all of the flowables and associated contexts in the FEDEFL and corresponds to the [flow list format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowList.md). This list includes CAS numbers and some synonyms for the flowables which can be helpful when mapping. This file also indicates which flowables are 'preferred' as well as which alternate units and conversion factors are available for each flowable. For more details about the flow list, please see the [EPA report](https://cfpub.epa.gov/si/si_public_record_report.cfm?dirEntryId=347251&Lab=NRMRL&simpleSearch=0&showCriteria=2&searchAll=elementary+flows&TIMSType=Published+Report&dateBeginPublishedPresented=07%2F31%2F2019).  
 
-* [Click here for the list of FEDEFL flows](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/resources/FedElemFlowList_1.0.9_all.xlsx)
+* [Click here for the list of FEDEFL flows](https://edap-ord-data-commons.s3.amazonaws.com/fedelemflowlist/FedElemFlowList_1.1.0_all.xlsx)
 
 **All current mappings**: This file provides all of the existing mappings housed within this repository and corresponds to the [flow mapping format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). This list includes the 'SourceFlowName' and 'SourceFlowContext' entries for various datasets and the corresponding 'TargetFlowName' and 'TargetFlowContext' which can be helpful when mapping. This file also indicates the 'SourceUnit', 'TargetUnit', and any 'ConversionFactor' that may have been used.  
 
-* [Click here for All Current Mappings](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/resources/All_Mappings.xlsx)
+* [Click here for All Current Mappings](https://edap-ord-data-commons.s3.amazonaws.com/fedelemflowlist/All_Mappings.xlsx)
 
 **All contexts**: This file provides all of the available environmental contexts for FEDEFL and corresponds to the [flow mapping format](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md). This list includes only the 'TargetFlowContext' names. This file is helpful when determining which contexts to assign for your flows.  
 
