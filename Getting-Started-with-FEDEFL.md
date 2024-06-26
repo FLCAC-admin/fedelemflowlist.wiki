@@ -169,7 +169,7 @@ Upon launching the binder, the mybinder interface will generate the connection t
 
 This will generate an upload button. Upload your mapped CSV file that conforms to the [mapping template](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/format%20specs/FlowMapping.md) prior to proceeding.
 
-In sequence, select the next two cells and click run. The resulting JSON file can be downloaded.
+In sequence, select the next three cells and click run. The resulting JSON file can be downloaded via the link "Download Mapping File".
 
 ![Generate JSON File for Download](https://github.com/USEPA/Federal-LCA-Commons-Elementary-Flow-List/blob/master/wiki/assets/generateJSON.png?raw=true)
 
