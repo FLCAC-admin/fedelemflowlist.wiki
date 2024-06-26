@@ -72,7 +72,7 @@ with open(CSV_FILE, "wb") as f:
       try:
         writer.writerow([flow.name, flow.refId, cat, refu.name])
       except:
-        writer.writerow(["[Error]", flow.refId, cat, refu.name])
+        writer.writerow(["[Flow encoding error]", flow.refId, cat, refu.name])
 ```
 
 You can specify the file path where you would like to save the output from openLCA.  
